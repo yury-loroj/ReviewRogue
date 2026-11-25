@@ -1,0 +1,29 @@
+[
+    {
+        "name" : "loroj", "senha" : "anamaria",
+        "img-id": "./IMG/users/p-id1.jpg",
+        "cargo" : "admin"
+    },
+    {
+        "name" : "Zapperson", "senha" : "1234",
+        "img-id": "./IMG/users/p-id1.jpg",
+        "cargo" : "admin"
+    },
+    {
+        "name" : "profluis", "senha" : "1234",
+        "img-id": "./IMG/users/p-id1.jpg",
+        "cargo" : "admin"
+    },
+    {
+        "name" : "user", "senha" : "1234",
+        "img-id": "./IMG/users/p-id1.jpg",
+        "cargo" : "default"
+    }
+]
+
+
+
+
+
+
+ 

@@ -1,14 +1,59 @@
-
-.formulario{
-    background-color: gold;
+body
+{   
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: cadetblue;
     
 }
-.formulario{
+
+
+/*formatação*/
+.config-form{
+    text-align: center;
+    font-size: large;
+    max-width: 450px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 80vh;
-    width: 80lvw;
+    height: 70vh;
+    margin: 0;
     
+}
+/*    */
+.config-form{
+    background-color: beige;
+    padding: 5%;
+    border-radius: 5%;
+
+}
+#userform{
+
+    margin-top: 5%;
+
+}
+.config-input{
+    max-width: 400px;
+    margin: 10%
+
+
+}
+button{
+    background-color: rgb(39, 37, 172);
+    color: beige;
+    padding: 10% 15%;
+    transition: all 0.2s ease;
+}
+button:hover{
+
+    background-color: rgb(30, 28, 156); /* Azul um pouco mais escuro */
+    transform: scale(1.05);
+}
+
+span{
+
+    display: none;
+
 }
