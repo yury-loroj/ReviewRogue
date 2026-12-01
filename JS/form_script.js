@@ -35,8 +35,13 @@ function login(){
    
     if (userform.value === dadospegos[0].name && senhaform.value === dadospegos[0].senha) {
         window.location.replace("index.html");
-    }else{
- 
+    }
+    
+    if (userform.value === dadospegos[3].name && senhaform.value === dadospegos[3].senha) {
+        window.location.replace("index.html");
+    }
+    else{
+        alert("Usuário ou senha incorretos, tente novamente.");
     }
     
 }
