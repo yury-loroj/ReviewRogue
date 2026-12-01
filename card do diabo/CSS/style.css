@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Arial";
+    gap: 16px;
+    justify-text: center;
+}
+.card{
+    background-color: #555555;
+    height: 400px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 4px 4px 12px #aaaa;
+    position: relative;
+    color:#f0f0f0;
+    text-shadow: 2px 2px 4px #000000;
+}
+.card:hover{
+    #imgcard{
+        animation: card .2s infinite;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    color:aqua;
+    #add{
+         animation: add .8s infinite;
+         animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+        
+    }
+}
+#imgcard{
+    position: relative;
+    left: 20%;
+    z-index: 1;
+    width: 60%;
+    height: 60%;
+    border-radius: 12px;
+}
+#imgtext{
+    position: absolute;
+    text-align: center;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    min-height: 39%;
+    border-radius: 8px;
+}
+#add{
+    position: absolute;
+    opacity: 0;
+    width: 0%;
+    height: 0%;
+    z-index: 3;
+}
+@keyframes card{
+    0%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(2.3);
+    }
+}
+@keyframes add{
+    0%{
+        opacity: 1;
+        width: 0%;
+        height: 0%;
+        left: 60%;
+    }
+    100%{
+        opacity: 1;
+        width: 60%;
+        height: 60%;
+        rotate: 65deg;
+        left: 100%;
+    }
+}
