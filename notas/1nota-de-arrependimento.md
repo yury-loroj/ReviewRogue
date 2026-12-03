@@ -5,3 +5,5 @@ vou usar arquivo de texto para desenhar a página, vou usar o home page de teste
 bem provavel que se der f5 as obras vão sumir
 
 conseguir fazer o texto pegar o arquivo e ainda de maneira simples com função e funcionou de terceira estou muito feliz to usando bastante console log 
+
+"chorar aqui"

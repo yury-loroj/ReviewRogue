@@ -1,0 +1,28 @@
+nav {
+  background-color: green;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0%;
+  left: 0%;
+  font-size: 150%;
+  width: 110%;
+  height: 15%;
+}
+main {
+  padding-top: 6%;
+}
+#pesquisar {
+  width: 100%;
+  font-size: 120%;
+  border-radius: 4px;
+  margin: 0%;
+}
+#buttonpesquisar {
+  width: 10%;
+  font-size: 120%;
+  border-radius: 4px;
+  margin: 0%;
+}

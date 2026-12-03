@@ -20,10 +20,11 @@ async function pegardados(database) {
 
 pegardados(database_obras);
 
-function pesquisar(nome){
-    return nome === dadospegos.name;
+
+
+function nome(){
+const pesquisa = dadospegos.filter(dados => (search.value))
+console.log(pesquisa)
 }
 
-const pesquisa = dadospegos.filter(pesquisar(search.value))
-console.log(pesquisa)
-
+buttonclick.addEventListener ("click", nome )

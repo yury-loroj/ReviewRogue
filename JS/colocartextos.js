@@ -3,10 +3,8 @@
 async function pegartextos(texto, elemento) {
     const resposta = await fetch(texto)
     const data = await resposta.text()
-    console.log(data)
  document.getElementById(elemento).innerHTML = await data
 }
-
 
 pegartextos("../DataBase/textos do site/homepage/p1.txt", "p1")
 pegartextos("../DataBase/textos do site/homepage/p2.txt", "p2")
