@@ -5,7 +5,7 @@ const buttonclick = document.getElementById("buttonlogin")
 const userform = document.getElementById("userform")
 const senhaform = document.getElementById("senhaform")
 
-const database_users = "../DataBase/perfis.json";
+const database_users = "../database/contas.json";
 
 let dadospegos = null;
 
@@ -33,13 +33,7 @@ function login(){
     console.log("Digitado:", userform.value, senhaform.value);
     console.log("No JSON:", dadospegos[0].name, dadospegos[0].senha);
 
-
-   
-    if (userform.value === dadospegos[0].name && senhaform.value === dadospegos[0].senha) {
-        window.location.replace("index.html");
-    }
-    
-    if (userform.value === dadospegos[3].name && senhaform.value === dadospegos[3].senha) {
+    if (userform.value == dadospegos[0].name && senhaform.value == dadospegos[0].senha) {
         window.location.replace("index.html");
     }
     else{
