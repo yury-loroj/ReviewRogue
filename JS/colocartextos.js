@@ -6,10 +6,10 @@ async function pegartextos(texto, elemento) {
  document.getElementById(elemento).innerHTML = await data
 }
 
-pegartextos("../database/textos do site/homepage/p1.txt", "p1")
-pegartextos("../database/textos do site/homepage/p2.txt", "p2")
-pegartextos("../database/textos do site/homepage/p3.txt", "p3")
-pegartextos("../database/textos do site/homepage/p4.txt", "p4")
-pegartextos("../database/textos do site/homepage/p5.txt", "p5")
-pegartextos("../database/textos do site/homepage/p6.txt", "p6")
-pegartextos("../database/textos do site/homepage/p7.txt", "p7") 
+pegartextos("./database/textos do site/homepage/p1.txt", "p1")
+pegartextos("./database/textos do site/homepage/p2.txt", "p2")
+pegartextos("./database/textos do site/homepage/p3.txt", "p3")
+pegartextos("./database/textos do site/homepage/p4.txt", "p4")
+pegartextos("./database/textos do site/homepage/p5.txt", "p5")
+pegartextos("./database/textos do site/homepage/p6.txt", "p6")
+pegartextos("./database/textos do site/homepage/p7.txt", "p7") 
