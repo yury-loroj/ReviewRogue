@@ -12,7 +12,7 @@ async function modifica() {
     document.getElementById("tipo").textContent = "Tipo: " + dadoachado.tipo;
     document.getElementById("genero").textContent = "Gênero: " + dadoachado.genero;
     document.getElementById("autor").textContent = "Autor: " + dadoachado.autor;
-    document.getElementById("id-do-id").textContent = "id: " + dadoachado.id;
+    document.getElementById("img-obra").src = dadoachado["img-url"];
 }
 
 document.addEventListener('dadosCarregados', () => {

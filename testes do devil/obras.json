@@ -7,8 +7,7 @@
         "genero": "crime",
         "autor": "Fernando Meirelles",
         "ano": 2002,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Cidade_de_Deus_(filme)"
+        "img-url": "../IMG/obras/CidadedeDeus.jpg"
     },
     {
         "id": 2,
@@ -18,8 +17,7 @@
         "genero": "drama",
         "autor": "Walter Salles",
         "ano": 1998,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Central_do_Brasil"
+        "img-url": ""
     },
     {
         "id": 3,
@@ -29,8 +27,7 @@
         "genero": "ação",
         "autor": "José Padilha",
         "ano": 2007,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Tropa_de_Elite_(filme)"
+        "img-url": ""
     },
     {
         "id": 4,
@@ -40,8 +37,7 @@
         "genero": "comédia",
         "autor": "Guel Arraes",
         "ano": 2000,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Auto_da_Compadecida_(filme)"
+        "img-url": ""
     },
     {
         "id": 5,
@@ -51,8 +47,7 @@
         "genero": "drama",
         "autor": "Glauber Rocha",
         "ano": 1964,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Deus_e_o_Diabo_na_Terra_do_Sol"
+        "img-url": ""
     },
     {
         "id": 6,
@@ -62,8 +57,7 @@
         "genero": "drama",
         "autor": "Glauber Rocha",
         "ano": 1967,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Terra_em_Transe"
+        "img-url": ""
     },
     {
         "id": 7,
@@ -73,8 +67,7 @@
         "genero": "drama",
         "autor": "Nelson Pereira dos Santos",
         "ano": 1963,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Vidas_Secas_(filme)"
+        "img-url": ""
     },
     {
         "id": 8,
@@ -84,8 +77,7 @@
         "genero": "comédia romântica",
         "autor": "Bruno Barreto",
         "ano": 1976,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Dona_Flor_e_Seus_Dois_Maridos_(filme)"
+        "img-url": ""
     },
     {
         "id": 9,
@@ -95,8 +87,7 @@
         "genero": "drama",
         "autor": "Hector Babenco",
         "ano": 1981,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Pixote:_A_Lei_do_Mais_Fraco"
+        "img-url": ""
     },
     {
         "id": 10,
@@ -106,8 +97,7 @@
         "genero": "drama",
         "autor": "Hector Babenco",
         "ano": 1985,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Beijo_da_Mulher_Aranha_(filme)"
+        "img-url": ""
     },
     {
         "id": 11,
@@ -117,8 +107,7 @@
         "genero": "drama",
         "autor": "Cacá Diegues",
         "ano": 1980,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Bye_Bye_Brasil"
+        "img-url": ""
     },
     {
         "id": 12,
@@ -128,8 +117,7 @@
         "genero": "comédia",
         "autor": "Joaquim Pedro de Andrade",
         "ano": 1969,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Macunaíma_(filme)"
+        "img-url": ""
     },
     {
         "id": 13,
@@ -139,8 +127,7 @@
         "genero": "drama",
         "autor": "Anselmo Duarte",
         "ano": 1962,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Pagador_de_Promessas"
+        "img-url": ""
     },
     {
         "id": 14,
@@ -150,8 +137,7 @@
         "genero": "experimental",
         "autor": "Mário Peixoto",
         "ano": 1931,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Limite_(filme)"
+        "img-url": ""
     },
     {
         "id": 15,
@@ -161,8 +147,7 @@
         "genero": "drama",
         "autor": "Nelson Pereira dos Santos",
         "ano": 1955,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Rio,_40_Graus"
+        "img-url": ""
     },
     {
         "id": 16,
@@ -172,8 +157,7 @@
         "genero": "drama",
         "autor": "Hector Babenco",
         "ano": 2003,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Carandiru_(filme)"
+        "img-url": ""
     },
     {
         "id": 17,
@@ -183,8 +167,7 @@
         "genero": "comédia dramática",
         "autor": "Heitor Dhalia",
         "ano": 2006,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Cheiro_do_Ralo"
+        "img-url": ""
     },
     {
         "id": 18,
@@ -194,8 +177,7 @@
         "genero": "documentário",
         "autor": "José Padilha",
         "ano": 2002,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Ônibus_174"
+        "img-url": ""
     },
     {
         "id": 19,
@@ -205,8 +187,7 @@
         "genero": "documentário",
         "autor": "Eduardo Coutinho",
         "ano": 2002,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Edifício_Master"
+        "img-url": ""
     },
     {
         "id": 20,
@@ -216,19 +197,17 @@
         "genero": "documentário",
         "autor": "Eduardo Coutinho",
         "ano": 1984,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Cabra_Marcado_para_Morrer"
+        "img-url": ""
     },
     {
         "id": 21,
-        "nome": "Santiago",
-        "sinopse": "João Moreira Salles revisita o antigo mordomo da família em um ensaio sobre memória.",
-        "tipo": "filme",
-        "genero": "documentário",
-        "autor": "João Moreira Salles",
-        "ano": 2007,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Santiago_(filme)"
+        "nome": "Meu Amigo Nietzsche",
+        "sinopse": "Drama sobre a relação de um jovem com a filosofia de Nietzsche.",
+        "tipo": "curta",
+        "genero": "drama",
+        "autor": "Fáuston da Silva",
+        "ano": 2012,
+        "img-url": ""
     },
     {
         "id": 22,
@@ -238,8 +217,7 @@
         "genero": "faroeste",
         "autor": "Kleber Mendonça Filho e Juliano Dornelles",
         "ano": 2019,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Bacurau_(filme)"
+        "img-url": ""
     },
     {
         "id": 23,
@@ -249,8 +227,7 @@
         "genero": "drama",
         "autor": "Kleber Mendonça Filho",
         "ano": 2016,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Aquarius_(filme)"
+        "img-url": ""
     },
     {
         "id": 24,
@@ -260,8 +237,7 @@
         "genero": "suspense",
         "autor": "Kleber Mendonça Filho",
         "ano": 2012,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Som_ao_Redor"
+        "img-url": ""
     },
     {
         "id": 25,
@@ -271,8 +247,7 @@
         "genero": "drama",
         "autor": "Anna Muylaert",
         "ano": 2015,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Que_Horas_Ela_Volta?"
+        "img-url": ""
     },
     {
         "id": 26,
@@ -282,8 +257,7 @@
         "genero": "drama",
         "autor": "Walter Salles",
         "ano": 2024,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Ainda_Estou_Aqui_(filme)"
+        "img-url": ""
     },
     {
         "id": 27,
@@ -293,8 +267,7 @@
         "genero": "drama",
         "autor": "Karim Aïnouz",
         "ano": 2019,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/A_Vida_Invisível"
+        "img-url": ""
     },
     {
         "id": 28,
@@ -304,8 +277,7 @@
         "genero": "drama",
         "autor": "Karim Aïnouz",
         "ano": 2002,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Madame_Satã_(filme)"
+        "img-url": ""
     },
     {
         "id": 29,
@@ -315,8 +287,7 @@
         "genero": "comédia",
         "autor": "Jorge Furtado",
         "ano": 2003,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Homem_que_Copiava"
+        "img-url": ""
     },
     {
         "id": 30,
@@ -326,8 +297,7 @@
         "genero": "comédia romântica",
         "autor": "Guel Arraes",
         "ano": 2003,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Lisbela_e_o_Prisioneiro"
+        "img-url": ""
     },
     {
         "id": 31,
@@ -337,8 +307,7 @@
         "genero": "comédia dramática",
         "autor": "Selton Mello",
         "ano": 2011,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Palhaço"
+        "img-url": ""
     },
     {
         "id": 32,
@@ -348,8 +317,7 @@
         "genero": "comédia negra",
         "autor": "Marcos Jorge",
         "ano": 2007,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Estômago_(filme)"
+        "img-url": ""
     },
     {
         "id": 33,
@@ -359,8 +327,7 @@
         "genero": "drama",
         "autor": "Cao Hamburger",
         "ano": 2006,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Ano_em_que_Meus_Pais_Saíram_de_Férias"
+        "img-url": ""
     },
     {
         "id": 34,
@@ -370,8 +337,7 @@
         "genero": "drama",
         "autor": "Walter Salles",
         "ano": 2001,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Abril_Despedaçado"
+        "img-url": ""
     },
     {
         "id": 35,
@@ -381,8 +347,7 @@
         "genero": "drama",
         "autor": "Walter Salles e Daniela Thomas",
         "ano": 1995,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Terra_Estrangeira"
+        "img-url": ""
     },
     {
         "id": 36,
@@ -392,8 +357,7 @@
         "genero": "drama biográfico",
         "autor": "Jayme Monjardim",
         "ano": 2004,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Olga_(filme)"
+        "img-url": ""
     },
     {
         "id": 37,
@@ -403,8 +367,7 @@
         "genero": "biografia",
         "autor": "Sandra Werneck e Walter Carvalho",
         "ano": 2004,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Cazuza:_O_Tempo_Não_Pára"
+        "img-url": ""
     },
     {
         "id": 38,
@@ -414,8 +377,7 @@
         "genero": "biografia",
         "autor": "Breno Silveira",
         "ano": 2005,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/2_Filhos_de_Francisco"
+        "img-url": ""
     },
     {
         "id": 39,
@@ -425,8 +387,7 @@
         "genero": "ação",
         "autor": "José Padilha",
         "ano": 2010,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Tropa_de_Elite_2"
+        "img-url": ""
     },
     {
         "id": 40,
@@ -436,8 +397,7 @@
         "genero": "drama",
         "autor": "Fábio Barreto",
         "ano": 1995,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Quatrilho"
+        "img-url": ""
     },
     {
         "id": 41,
@@ -447,8 +407,7 @@
         "genero": "comédia histórica",
         "autor": "Carla Camurati",
         "ano": 1995,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Carlota_Joaquina,_Princesa_do_Brasil"
+        "img-url": ""
     },
     {
         "id": 42,
@@ -458,8 +417,7 @@
         "genero": "drama histórico",
         "autor": "Bruno Barreto",
         "ano": 1997,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Que_É_Isso,_Companheiro?"
+        "img-url": ""
     },
     {
         "id": 43,
@@ -469,8 +427,7 @@
         "genero": "crime",
         "autor": "Hector Babenco",
         "ano": 1977,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Lúcio_Flávio,_o_Passageiro_da_Agonia"
+        "img-url": ""
     },
     {
         "id": 44,
@@ -480,8 +437,7 @@
         "genero": "drama",
         "autor": "Suzana Amaral",
         "ano": 1985,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/A_Hora_da_Estrela_(filme)"
+        "img-url": ""
     },
     {
         "id": 45,
@@ -491,8 +447,7 @@
         "genero": "drama",
         "autor": "Leon Hirszman",
         "ano": 1981,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Eles_Não_Usam_Black-Tie_(filme)"
+        "img-url": ""
     },
     {
         "id": 46,
@@ -502,8 +457,7 @@
         "genero": "drama histórico",
         "autor": "Cacá Diegues",
         "ano": 1976,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Xica_da_Silva_(filme)"
+        "img-url": ""
     },
     {
         "id": 47,
@@ -513,8 +467,7 @@
         "genero": "suspense",
         "autor": "Roberto Farias",
         "ano": 1982,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Pra_Frente,_Brasil"
+        "img-url": ""
     },
     {
         "id": 48,
@@ -524,8 +477,7 @@
         "genero": "drama erótico",
         "autor": "Neville d'Almeida",
         "ano": 1978,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/A_Dama_do_Lotação_(filme)"
+        "img-url": ""
     },
     {
         "id": 49,
@@ -535,8 +487,7 @@
         "genero": "faroeste",
         "autor": "Lima Barreto",
         "ano": 1953,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Cangaceiro_(filme)"
+        "img-url": ""
     },
     {
         "id": 50,
@@ -546,8 +497,7 @@
         "genero": "drama",
         "autor": "Luiz Fernando Carvalho",
         "ano": 2001,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Lavoura_Arcaica_(filme)"
+        "img-url": ""
     },
     {
         "id": 51,
@@ -557,8 +507,7 @@
         "genero": "suspense",
         "autor": "Beto Brant",
         "ano": 2001,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Invasor_(filme)"
+        "img-url": ""
     },
     {
         "id": 52,
@@ -568,8 +517,7 @@
         "genero": "drama",
         "autor": "Sérgio Machado",
         "ano": 2005,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Cidade_Baixa_(filme)"
+        "img-url": ""
     },
     {
         "id": 53,
@@ -579,8 +527,7 @@
         "genero": "drama",
         "autor": "Walter Salles e Daniela Thomas",
         "ano": 2008,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Linha_de_Passe"
+        "img-url": ""
     },
     {
         "id": 54,
@@ -590,8 +537,7 @@
         "genero": "crime",
         "autor": "Mauro Lima",
         "ano": 2008,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Meu_Nome_Não_É_Johnny"
+        "img-url": ""
     },
     {
         "id": 55,
@@ -601,8 +547,7 @@
         "genero": "comédia",
         "autor": "Roberto Santucci",
         "ano": 2010,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/De_Pernas_pro_Ar"
+        "img-url": ""
     },
     {
         "id": 56,
@@ -612,8 +557,7 @@
         "genero": "comédia",
         "autor": "André Pellenz",
         "ano": 2013,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Minha_Mãe_é_uma_Peça"
+        "img-url": ""
     },
     {
         "id": 57,
@@ -623,8 +567,7 @@
         "genero": "drama",
         "autor": "Hilton Lacerda",
         "ano": 2013,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Tatuagem_(filme)"
+        "img-url": ""
     },
     {
         "id": 58,
@@ -634,8 +577,7 @@
         "genero": "drama",
         "autor": "Gabriel Mascaro",
         "ano": 2015,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Boi_Neon"
+        "img-url": ""
     },
     {
         "id": 59,
@@ -645,8 +587,7 @@
         "genero": "drama biográfico",
         "autor": "Wagner Moura",
         "ano": 2019,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Marighella_(filme)"
+        "img-url": ""
     },
     {
         "id": 60,
@@ -656,8 +597,7 @@
         "genero": "drama",
         "autor": "Laís Bodanzky",
         "ano": 2001,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Bicho_de_Sete_Cabeças_(filme)"
+        "img-url": ""
     },
     {
         "id": 61,
@@ -667,8 +607,7 @@
         "genero": "drama",
         "autor": "Fernando Meirelles e Paulo Morelli",
         "ano": 2002,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Cidade_dos_Homens_(série)"
+        "img-url": ""
     },
     {
         "id": 62,
@@ -678,8 +617,7 @@
         "genero": "policial",
         "autor": "Rubem Fonseca",
         "ano": 2005,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Mandrake_(série_de_televisão)"
+        "img-url": ""
     },
     {
         "id": 63,
@@ -689,8 +627,7 @@
         "genero": "ficção científica",
         "autor": "Pedro Aguilera",
         "ano": 2016,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/3%_(série)"
+        "img-url": ""
     },
     {
         "id": 64,
@@ -700,8 +637,7 @@
         "genero": "drama",
         "autor": "José Padilha",
         "ano": 2018,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/O_Mecanismo_(série)"
+        "img-url": ""
     },
     {
         "id": 65,
@@ -711,8 +647,7 @@
         "genero": "fantasia",
         "autor": "Carlos Saldanha",
         "ano": 2021,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Cidade_Invisível_(série)"
+        "img-url": ""
     },
     {
         "id": 66,
@@ -722,8 +657,7 @@
         "genero": "drama",
         "autor": "Kondzilla",
         "ano": 2019,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Sintonia_(série)"
+        "img-url": ""
     },
     {
         "id": 67,
@@ -733,8 +667,7 @@
         "genero": "drama",
         "autor": "Giuliano Cedroni e Heather Roth",
         "ano": 2019,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Coisa_Mais_Linda"
+        "img-url": ""
     },
     {
         "id": 68,
@@ -744,8 +677,7 @@
         "genero": "comédia",
         "autor": "Oduvaldo Vianna Filho e Armando Costa",
         "ano": 2001,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/A_Grande_Família_(2001)"
+        "img-url": ""
     },
     {
         "id": 69,
@@ -755,8 +687,7 @@
         "genero": "infantil",
         "autor": "Monteiro Lobato",
         "ano": 2001,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Sítio_do_Picapau_Amarelo_(2001)"
+        "img-url": ""
     },
     {
         "id": 70,
@@ -766,8 +697,7 @@
         "genero": "fantasia",
         "autor": "Luiz Fernando Carvalho e Carlos Alberto Soffredini",
         "ano": 2005,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Hoje_é_Dia_de_Maria"
+        "img-url": ""
     },
     {
         "id": 71,
@@ -777,8 +707,7 @@
         "genero": "drama",
         "autor": "Luiz Fernando Carvalho",
         "ano": 2008,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Capitu_(minissérie)"
+        "img-url": ""
     },
     {
         "id": 72,
@@ -788,8 +717,7 @@
         "genero": "drama",
         "autor": "Manuela Dias",
         "ano": 2016,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Justiça_(série)"
+        "img-url": ""
     },
     {
         "id": 73,
@@ -799,8 +727,7 @@
         "genero": "drama",
         "autor": "George Moura e Sergio Goldenberg",
         "ano": 2018,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Onde_Nascem_os_Fortes"
+        "img-url": ""
     },
     {
         "id": 74,
@@ -810,19 +737,17 @@
         "genero": "drama",
         "autor": "Estela Renner, Flávia Lacerda e Marcos Nisti",
         "ano": 2019,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Aruanas"
+        "img-url": ""
     },
     {
         "id": 75,
-        "nome": "Irmandade",
-        "sinopse": "Uma advogada se infiltra numa facção criminosa para libertar o irmão.",
+        "nome": "Os Normais",
+        "sinopse": "Rui e Vani, um casal de classe média, enfrentam o cotidiano com humor e neuroses.",
         "tipo": "série",
-        "genero": "crime",
-        "autor": "Pedro Morelli",
-        "ano": 2019,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Irmandade_(série)"
+        "genero": "comédia",
+        "autor": "Alexandre Machado e Fernanda Young",
+        "ano": 2001,
+        "img-url": ""
     },
     {
         "id": 76,
@@ -832,8 +757,7 @@
         "genero": "crime",
         "autor": "Breno Silveira",
         "ano": 2021,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Dom_(série)"
+        "img-url": ""
     },
     {
         "id": 77,
@@ -843,8 +767,7 @@
         "genero": "drama",
         "autor": "Carla Faour e Julia Spadaccini",
         "ano": 2019,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Segunda_Chamada"
+        "img-url": ""
     },
     {
         "id": 78,
@@ -854,8 +777,7 @@
         "genero": "drama histórico",
         "autor": "Alessandro Marson e Angela Chaves",
         "ano": 2017,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Os_Dias_Eram_Assim"
+        "img-url": ""
     },
     {
         "id": 79,
@@ -865,8 +787,7 @@
         "genero": "drama",
         "autor": "Lucas Paraizo",
         "ano": 2017,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Sob_Pressão_(série)"
+        "img-url": ""
     },
     {
         "id": 80,
@@ -876,8 +797,7 @@
         "genero": "infantil",
         "autor": "Flávio de Souza",
         "ano": 1994,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Castelo_Rá-Tim-Bum"
+        "img-url": ""
     },
     {
         "id": 81,
@@ -887,19 +807,17 @@
         "genero": "drama",
         "autor": "Cao Hamburger",
         "ano": 2006,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Filhos_do_Carnaval"
+        "img-url": ""
     },
     {
         "id": 82,
-        "nome": "Alice",
-        "sinopse": "Uma jovem do interior se muda para São Paulo e vai trabalhar em uma agência publicitária.",
+        "nome": "Tapas & Beijos",
+        "sinopse": "Fátima e Sueli, amigas que trabalham numa loja de noivas, vivem confusões amorosas e familiares.",
         "tipo": "série",
-        "genero": "drama",
-        "autor": "Karim Aïnouz, Sérgio Machado e Marcelo Gomes",
-        "ano": 2008,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Alice_(série_de_televisão)"
+        "genero": "comédia",
+        "autor": "Cláudio Paiva",
+        "ano": 2011,
+        "img-url": ""
     },
     {
         "id": 83,
@@ -909,8 +827,7 @@
         "genero": "telenovela",
         "autor": "Benedito Ruy Barbosa",
         "ano": 1990,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Pantanal_(telenovela_de_1990)"
+        "img-url": ""
     },
     {
         "id": 84,
@@ -920,19 +837,17 @@
         "genero": "telenovela",
         "autor": "Gilberto Braga",
         "ano": 1988,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Vale_Tudo_(telenovela)"
+        "img-url": ""
     },
     {
         "id": 85,
-        "nome": "Roque Santeiro",
-        "sinopse": "Uma cidadezinha vive à sombra do mito de um herói que supostamente morreu.",
+        "nome": "Avenida Brasil",
+        "sinopse": "Rita, criada num lixão, volta anos depois para se vingar de Carminha, a madrasta que a abandonou.",
         "tipo": "série",
         "genero": "telenovela",
-        "autor": "Dias Gomes e Aguinaldo Silva",
-        "ano": 1985,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Roque_Santeiro_(telenovela)"
+        "autor": "João Emanuel Carneiro",
+        "ano": 2012,
+        "img-url": ""
     },
     {
         "id": 86,
@@ -942,8 +857,7 @@
         "genero": "documentário",
         "autor": "Jorge Furtado",
         "ano": 1989,
-        "img-url": "",
-        "link-wikipedia": "https://pt.wikipedia.org/wiki/Ilha_das_Flores"
+        "img-url": ""
     },
     {
         "id": 87,
@@ -953,8 +867,7 @@
         "genero": "ficção científica",
         "autor": "Kleber Mendonça Filho",
         "ano": 2009,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 88,
@@ -964,8 +877,7 @@
         "genero": "drama",
         "autor": "Kleber Mendonça Filho",
         "ano": 2005,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 89,
@@ -975,8 +887,7 @@
         "genero": "fantasia",
         "autor": "Kleber Mendonça Filho",
         "ano": 2004,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 90,
@@ -986,8 +897,7 @@
         "genero": "drama",
         "autor": "Jorge Furtado e Ana Luiza Azevedo",
         "ano": 1988,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 91,
@@ -997,8 +907,7 @@
         "genero": "comédia",
         "autor": "Jorge Furtado e José Pedro Goulart",
         "ano": 1986,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 92,
@@ -1008,8 +917,7 @@
         "genero": "drama",
         "autor": "Paulo Machline",
         "ano": 1998,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 93,
@@ -1019,8 +927,7 @@
         "genero": "drama",
         "autor": "Ana Luiza Azevedo",
         "ano": 2002,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 94,
@@ -1030,19 +937,17 @@
         "genero": "animação",
         "autor": "Márcio Ramos",
         "ano": 2006,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 95,
-        "nome": "Aruanda",
-        "sinopse": "Retrato de uma comunidade quilombola da Paraíba e seu trabalho com cerâmica.",
-        "tipo": "curta",
-        "genero": "documentário",
-        "autor": "Linduarte Noronha",
-        "ano": 1960,
-        "img-url": "",
-        "link-wikipedia": ""
+        "nome": "Minha Mãe É uma Peça 2",
+        "sinopse": "Dona Hermínia lida com a vida dos filhos adultos e com novas confusões em família.",
+        "tipo": "filme",
+        "genero": "comédia",
+        "autor": "Susana Garcia",
+        "ano": 2016,
+        "img-url": ""
     },
     {
         "id": 96,
@@ -1052,8 +957,7 @@
         "genero": "documentário",
         "autor": "Leon Hirszman",
         "ano": 1964,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 97,
@@ -1063,8 +967,7 @@
         "genero": "experimental",
         "autor": "Glauber Rocha",
         "ano": 1959,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 98,
@@ -1074,8 +977,7 @@
         "genero": "animação",
         "autor": "Rosana Urbes",
         "ano": 2014,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 99,
@@ -1085,8 +987,7 @@
         "genero": "experimental",
         "autor": "Zózimo Bulbul",
         "ano": 1973,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     },
     {
         "id": 100,
@@ -1096,7 +997,6 @@
         "genero": "drama",
         "autor": "Esmir Filho",
         "ano": 2006,
-        "img-url": "",
-        "link-wikipedia": ""
+        "img-url": ""
     }
 ]

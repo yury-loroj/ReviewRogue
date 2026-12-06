@@ -1,2 +1,6 @@
 /* css do filme, serie e curta */
 
+.obras {
+    display: flex;
+    flex-direction: row;
+}
