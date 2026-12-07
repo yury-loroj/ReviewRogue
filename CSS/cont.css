@@ -1,0 +1,111 @@
+main {
+  padding-top: 5%;
+  div{
+    background-color:rgba(255, 255, 255, 0.7);
+    justify-content: center;
+    position: relative;
+    border-radius: 4px;
+    z-index: 1;
+    text-align: left;
+    margin-left: 6%;
+    margin-top: 2%;
+  }
+   h1{
+      text-align: center;
+    }
+   h2{
+      text-align: center;
+    }
+    p{
+      margin-left: 2%;
+      margin-right: 2%;
+      top: 0%;
+    }
+}
+main#obra{
+font-size: 50%;
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 2rem;
+}
+#dir{
+  float: right;
+  height: 12em;
+  width: auto;
+  margin-right: 1%;
+  margin-left: 1%;
+  border-radius: 12px;
+  }
+#esq{
+  float: left;
+  height: 12em;
+  width: auto;
+  margin-right: 1%;
+  margin-left: 1%;
+  border-radius: 12px;
+  }
+#info{
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    color: #222222;
+    margin: 0;
+    padding: 1rem;
+    position: relative;
+    right: 20%;
+    z-index: 0;
+    font-size: 150%;
+    opacity: 0;
+  }
+  .card{
+    background-color: #555555;
+    height: 400px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 4px 4px 12px #aaaa;
+    position: relative;
+    color:#f0f0f0;
+    text-shadow: 2px 2px 4px #000000;
+}
+.card:hover + #info{
+        color: rgb(255, 255, 255);
+         animation: info infinite .8s;
+         animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+}
+#img-obra{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+}
+#imgtext{
+    position: relative;
+    top: -25%;
+    left: -7%;
+    text-align: center;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.5);
+    width: 101%;
+    min-height: 19%;
+    border-radius: 8px;
+}
+@keyframes card{
+    0%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(2.3);
+    }
+}
+@keyframes info{
+    0%{
+        opacity: 0;
+        left: -15%;
+    }
+    100%{
+        opacity: 1;
+        left: 1%;
+    }
+}
