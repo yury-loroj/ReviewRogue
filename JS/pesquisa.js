@@ -1,15 +1,10 @@
-// variaveis dos elementos da nav
+// variaveis
 const search = document.getElementById("pesquisar")
 const buttonclick = document.getElementById("buttonpesquisar")
-const buttonrandom = document.getElementById("randombutton")
-
-// variaveis de outros lugares
-const database_obras = "../database/obras.json";
-
-
+const database_obras = "../database/obras.json"; 
 window.obras = null;
 
-//função que vai pegar os dados do database
+// funcao async para pegar dados
 async function pegardados(database) {
 
     const resposta = await fetch(database)
@@ -22,20 +17,14 @@ async function pegardados(database) {
 
 pegardados(database_obras);
 
-//ele vai pegar a id da variavel 
+//funcao que filtra nome e coloca um id na pagina
+function procuranome(){
 
-function nome(){
-
-    const pesquisa = window.obras.filter(item => item.nome.toLowerCase() == search.value.toLowerCase())
-const pesquisa4 = window.obras.filter(item => item.tipo == "filme")
-const pesquisa2 = window.obras.filter(item => item.tipo == "série")
-const pesquisa3 = window.obras.filter(item => item.tipo == "curta")
-console.log(pesquisa)
-console.log(pesquisa2)
-console.log(pesquisa3)
-
-window.location.href = `../HTML/obra.html?id=${pesquisa[0].id}`;
+    const pesquisa = window.obras.filter(item => item.nome.toLowerCase().includes(search.value.toLowerCase()))
+    console.log(pesquisa)
+    window.location.href = `../HTML/obra.html?id=${pesquisa[0].id}`;
+    
 }
 
-buttonclick.addEventListener ("click", nome )
+buttonclick.addEventListener ("click", procuranome)
 

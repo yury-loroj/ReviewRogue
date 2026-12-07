@@ -7,7 +7,7 @@
         "genero": "crime",
         "autor": "Fernando Meirelles",
         "ano": 2002,
-        "img-url": "../IMG/obras/CidadedeDeus.jpg"
+        "img-url": "../IMG/obras/filmes/CidadedeDeus.jpg"
     },
     {
         "id": 2,
@@ -17,7 +17,7 @@
         "genero": "drama",
         "autor": "Walter Salles",
         "ano": 1998,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Central_do_Brasil_poster.jpg"
     },
     {
         "id": 3,
@@ -27,7 +27,7 @@
         "genero": "ação",
         "autor": "José Padilha",
         "ano": 2007,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/TropaDeElitePoster.jpg"
     },
     {
         "id": 4,
@@ -37,7 +37,7 @@
         "genero": "comédia",
         "autor": "Guel Arraes",
         "ano": 2000,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O_auto_da_compadecida.jpg"
     },
     {
         "id": 5,
@@ -47,7 +47,7 @@
         "genero": "drama",
         "autor": "Glauber Rocha",
         "ano": 1964,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Poster_Deus_e_o_Diabo_na_Terra_do_Sol.png"
     },
     {
         "id": 6,
@@ -57,7 +57,7 @@
         "genero": "drama",
         "autor": "Glauber Rocha",
         "ano": 1967,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Terra_em_Transe_cartaz.png"
     },
     {
         "id": 7,
@@ -67,7 +67,7 @@
         "genero": "drama",
         "autor": "Nelson Pereira dos Santos",
         "ano": 1963,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Vidas_Secas_CN_0116A.jpg"
     },
     {
         "id": 8,
@@ -77,7 +77,7 @@
         "genero": "comédia romântica",
         "autor": "Bruno Barreto",
         "ano": 1976,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Dona_flor_e_seus_dois_maridos_1.jpg"
     },
     {
         "id": 9,
@@ -87,7 +87,7 @@
         "genero": "drama",
         "autor": "Hector Babenco",
         "ano": 1981,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Pixote,_a_lei_do_mais_fraco.png"
     },
     {
         "id": 10,
@@ -97,7 +97,7 @@
         "genero": "drama",
         "autor": "Hector Babenco",
         "ano": 1985,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Kiss_Of_The_Spiderwoman.jpg"
     },
     {
         "id": 11,
@@ -107,7 +107,7 @@
         "genero": "drama",
         "autor": "Cacá Diegues",
         "ano": 1980,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Cartaz_Bye_Bye_Brasil.png"
     },
     {
         "id": 12,
@@ -117,7 +117,7 @@
         "genero": "comédia",
         "autor": "Joaquim Pedro de Andrade",
         "ano": 1969,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Macunaíma_cartaz.png"
     },
     {
         "id": 13,
@@ -127,7 +127,7 @@
         "genero": "drama",
         "autor": "Anselmo Duarte",
         "ano": 1962,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O_Pagador_de_Promessas_poster.png"
     },
     {
         "id": 14,
@@ -137,7 +137,7 @@
         "genero": "experimental",
         "autor": "Mário Peixoto",
         "ano": 1931,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Limite_(filme).jpg"
     },
     {
         "id": 15,
@@ -147,7 +147,7 @@
         "genero": "drama",
         "autor": "Nelson Pereira dos Santos",
         "ano": 1955,
-        "img-url": ""
+        "img-url": "..IMG/obras/filmes/Rio_40_Graus.png"
     },
     {
         "id": 16,
@@ -157,7 +157,7 @@
         "genero": "drama",
         "autor": "Hector Babenco",
         "ano": 2003,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Carandiru_filme.jpg"
     },
     {
         "id": 17,
@@ -177,7 +177,7 @@
         "genero": "documentário",
         "autor": "José Padilha",
         "ano": 2002,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Ônibus_174.jpg"
     },
     {
         "id": 19,
@@ -187,7 +187,7 @@
         "genero": "documentário",
         "autor": "Eduardo Coutinho",
         "ano": 2002,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Edifício_Master.png"
     },
     {
         "id": 20,
@@ -197,7 +197,7 @@
         "genero": "documentário",
         "autor": "Eduardo Coutinho",
         "ano": 1984,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Cabra-marcado-para-morrer-poster03.png"
     },
     {
         "id": 21,
@@ -207,7 +207,7 @@
         "genero": "drama",
         "autor": "Fáuston da Silva",
         "ano": 2012,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/meuamigonietzche.jpeg"
     },
     {
         "id": 22,
@@ -217,7 +217,7 @@
         "genero": "faroeste",
         "autor": "Kleber Mendonça Filho e Juliano Dornelles",
         "ano": 2019,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Bacurau_(filme).jpeg"
     },
     {
         "id": 23,
@@ -227,7 +227,7 @@
         "genero": "drama",
         "autor": "Kleber Mendonça Filho",
         "ano": 2016,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Aquarius_(filme).jpg"
     },
     {
         "id": 24,
@@ -237,7 +237,7 @@
         "genero": "suspense",
         "autor": "Kleber Mendonça Filho",
         "ano": 2012,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O_Som_ao_Redor.jpg"
     },
     {
         "id": 25,
@@ -247,7 +247,7 @@
         "genero": "drama",
         "autor": "Anna Muylaert",
         "ano": 2015,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Que_horas_ela_volta_ver3_xlg.jpg"
     },
     {
         "id": 26,
@@ -257,7 +257,7 @@
         "genero": "drama",
         "autor": "Walter Salles",
         "ano": 2024,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Ainda_Estou_Aqui_2024_poster.jpg"
     },
     {
         "id": 27,
@@ -267,7 +267,7 @@
         "genero": "drama",
         "autor": "Karim Aïnouz",
         "ano": 2019,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/A_Vida_Invisível_de_Eurídice_Gusmão2.jpg"
     },
     {
         "id": 28,
@@ -277,7 +277,7 @@
         "genero": "drama",
         "autor": "Karim Aïnouz",
         "ano": 2002,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Madame_Satã_2002.jpg"
     },
     {
         "id": 29,
@@ -287,7 +287,7 @@
         "genero": "comédia",
         "autor": "Jorge Furtado",
         "ano": 2003,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O_Homem_que_Copiava.jpg"
     },
     {
         "id": 30,
@@ -297,7 +297,7 @@
         "genero": "comédia romântica",
         "autor": "Guel Arraes",
         "ano": 2003,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Lisbela_e_o_Prisioneiro.jpg"
     },
     {
         "id": 31,
@@ -307,7 +307,7 @@
         "genero": "comédia dramática",
         "autor": "Selton Mello",
         "ano": 2011,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O_Palhaco_poster_vert.jpg"
     },
     {
         "id": 32,
@@ -317,7 +317,7 @@
         "genero": "comédia negra",
         "autor": "Marcos Jorge",
         "ano": 2007,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Pôster_Estômago.jpg"
     },
     {
         "id": 33,
@@ -327,7 +327,7 @@
         "genero": "drama",
         "autor": "Cao Hamburger",
         "ano": 2006,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O_Ano_em_Que_Meus_Pais_Sairam_de_Ferias.jpg"
     },
     {
         "id": 34,
@@ -337,7 +337,7 @@
         "genero": "drama",
         "autor": "Walter Salles",
         "ano": 2001,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/AbrilDespedaçado.jpg"
     },
     {
         "id": 35,
@@ -357,7 +357,7 @@
         "genero": "drama biográfico",
         "autor": "Jayme Monjardim",
         "ano": 2004,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Terra_Estrangeira.jpg"
     },
     {
         "id": 37,
@@ -367,7 +367,7 @@
         "genero": "biografia",
         "autor": "Sandra Werneck e Walter Carvalho",
         "ano": 2004,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Cazuza_-_O_Tempo_Não_Pára.jpg"
     },
     {
         "id": 38,
@@ -377,7 +377,7 @@
         "genero": "biografia",
         "autor": "Breno Silveira",
         "ano": 2005,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/2_Filhos_de_Francisco.jpg"
     },
     {
         "id": 39,
@@ -387,7 +387,7 @@
         "genero": "ação",
         "autor": "José Padilha",
         "ano": 2010,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Tropa_de_Elite_2.jpg"
     },
     {
         "id": 40,
@@ -397,7 +397,7 @@
         "genero": "drama",
         "autor": "Fábio Barreto",
         "ano": 1995,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O-quatrilho.jpg"
     },
     {
         "id": 41,
@@ -407,7 +407,7 @@
         "genero": "comédia histórica",
         "autor": "Carla Camurati",
         "ano": 1995,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Carlota_Joaquina,_Princesa_do_Brazil_(1995)_Poster.jpg"
     },
     {
         "id": 42,
@@ -417,7 +417,7 @@
         "genero": "drama histórico",
         "autor": "Bruno Barreto",
         "ano": 1997,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O-que-e-isso-companheiro-poster03.jpg"
     },
     {
         "id": 43,
@@ -427,7 +427,7 @@
         "genero": "crime",
         "autor": "Hector Babenco",
         "ano": 1977,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Lucio_Flavio_poster.jpg"
     },
     {
         "id": 44,
@@ -437,7 +437,7 @@
         "genero": "drama",
         "autor": "Suzana Amaral",
         "ano": 1985,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/A_Hora_da_Estrela_(filme).jpg"
     },
     {
         "id": 45,
@@ -447,7 +447,7 @@
         "genero": "drama",
         "autor": "Leon Hirszman",
         "ano": 1981,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Eles_não_usam_black_tie-cartaz1.jpg"
     },
     {
         "id": 46,
@@ -457,7 +457,7 @@
         "genero": "drama histórico",
         "autor": "Cacá Diegues",
         "ano": 1976,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Xica_da_Silva.jpg"
     },
     {
         "id": 47,
@@ -467,7 +467,7 @@
         "genero": "suspense",
         "autor": "Roberto Farias",
         "ano": 1982,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Pra_Frente_Brasil.png"
     },
     {
         "id": 48,
@@ -477,7 +477,7 @@
         "genero": "drama erótico",
         "autor": "Neville d'Almeida",
         "ano": 1978,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/A_Dama_do_Lotação.jpg"
     },
     {
         "id": 49,
@@ -487,7 +487,7 @@
         "genero": "faroeste",
         "autor": "Lima Barreto",
         "ano": 1953,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Cangaceiro_1953.jpg"
     },
     {
         "id": 50,
@@ -497,7 +497,7 @@
         "genero": "drama",
         "autor": "Luiz Fernando Carvalho",
         "ano": 2001,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Lavoura_Arcaica_Poster.jpg"
     },
     {
         "id": 51,
@@ -507,7 +507,7 @@
         "genero": "suspense",
         "autor": "Beto Brant",
         "ano": 2001,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/O_Invasor.jpg"
     },
     {
         "id": 52,
@@ -517,7 +517,7 @@
         "genero": "drama",
         "autor": "Sérgio Machado",
         "ano": 2005,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Cidade_baixa.png"
     },
     {
         "id": 53,
@@ -527,7 +527,7 @@
         "genero": "drama",
         "autor": "Walter Salles e Daniela Thomas",
         "ano": 2008,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Linha_de_Passe.jpg"
     },
     {
         "id": 54,
@@ -537,7 +537,7 @@
         "genero": "crime",
         "autor": "Mauro Lima",
         "ano": 2008,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Meu_Nome_não_É_Johnny.jpg"
     },
     {
         "id": 55,
@@ -547,7 +547,7 @@
         "genero": "comédia",
         "autor": "Roberto Santucci",
         "ano": 2010,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/De_Pernas_pro_Ar_1.jpg"
     },
     {
         "id": 56,
@@ -557,7 +557,7 @@
         "genero": "comédia",
         "autor": "André Pellenz",
         "ano": 2013,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Minha_Mãe_é_uma_Peça.jpg"
     },
     {
         "id": 57,
@@ -567,7 +567,7 @@
         "genero": "drama",
         "autor": "Hilton Lacerda",
         "ano": 2013,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Poster_de_Tatuagem.jpg"
     },
     {
         "id": 58,
@@ -577,7 +577,7 @@
         "genero": "drama",
         "autor": "Gabriel Mascaro",
         "ano": 2015,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Boi_Neon.jpg"
     },
     {
         "id": 59,
@@ -587,7 +587,7 @@
         "genero": "drama biográfico",
         "autor": "Wagner Moura",
         "ano": 2019,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Marighella_poster.jpg"
     },
     {
         "id": 60,
@@ -597,7 +597,7 @@
         "genero": "drama",
         "autor": "Laís Bodanzky",
         "ano": 2001,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Bicho_de_Sete_Cabeças_poster.jpg"
     },
     {
         "id": 61,
@@ -607,7 +607,7 @@
         "genero": "drama",
         "autor": "Fernando Meirelles e Paulo Morelli",
         "ano": 2002,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Logotipo_de_Cidade_dos_Homens.jpg"
     },
     {
         "id": 62,
@@ -617,7 +617,7 @@
         "genero": "policial",
         "autor": "Rubem Fonseca",
         "ano": 2005,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Mandrake_HBO.jpg"
     },
     {
         "id": 63,
@@ -627,7 +627,7 @@
         "genero": "ficção científica",
         "autor": "Pedro Aguilera",
         "ano": 2016,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/3%_title_card.png"
     },
     {
         "id": 64,
@@ -637,7 +637,7 @@
         "genero": "drama",
         "autor": "José Padilha",
         "ano": 2018,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/O_Mecanismo.jpg"
     },
     {
         "id": 65,
@@ -647,7 +647,7 @@
         "genero": "fantasia",
         "autor": "Carlos Saldanha",
         "ano": 2021,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Cidade_Invisível,_cartaz.png"
     },
     {
         "id": 66,
@@ -657,7 +657,7 @@
         "genero": "drama",
         "autor": "Kondzilla",
         "ano": 2019,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/sintonia.jpeg"
     },
     {
         "id": 67,
@@ -667,7 +667,7 @@
         "genero": "drama",
         "autor": "Giuliano Cedroni e Heather Roth",
         "ano": 2019,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Coisa_Mais_Linda_Netflix.jpg"
     },
     {
         "id": 68,
@@ -677,7 +677,7 @@
         "genero": "comédia",
         "autor": "Oduvaldo Vianna Filho e Armando Costa",
         "ano": 2001,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/A_grande_família_logo.jpg"
     },
     {
         "id": 69,
@@ -687,7 +687,7 @@
         "genero": "infantil",
         "autor": "Monteiro Lobato",
         "ano": 2001,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Sitio_do_Picapau_Amarelo_(2001)_logo.jpg"
     },
     {
         "id": 70,
@@ -697,7 +697,7 @@
         "genero": "fantasia",
         "autor": "Luiz Fernando Carvalho e Carlos Alberto Soffredini",
         "ano": 2005,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Hoje_é_Dia_de_Maria_poster.JPG"
     },
     {
         "id": 71,
@@ -717,7 +717,7 @@
         "genero": "drama",
         "autor": "Manuela Dias",
         "ano": 2016,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Capitu_poster.jpg"
     },
     {
         "id": 73,
@@ -727,7 +727,7 @@
         "genero": "drama",
         "autor": "George Moura e Sergio Goldenberg",
         "ano": 2018,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Logotipo_de_Onde_Nascem_os_Fortes.png"
     },
     {
         "id": 74,
@@ -737,7 +737,7 @@
         "genero": "drama",
         "autor": "Estela Renner, Flávia Lacerda e Marcos Nisti",
         "ano": 2019,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Aruanas_-_Globoplay.jpg"
     },
     {
         "id": 75,
@@ -747,7 +747,7 @@
         "genero": "comédia",
         "autor": "Alexandre Machado e Fernanda Young",
         "ano": 2001,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/osnormais.jpeg"
     },
     {
         "id": 76,
@@ -757,7 +757,7 @@
         "genero": "crime",
         "autor": "Breno Silveira",
         "ano": 2021,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Dom_(2021).jpg"
     },
     {
         "id": 77,
@@ -767,7 +767,7 @@
         "genero": "drama",
         "autor": "Carla Faour e Julia Spadaccini",
         "ano": 2019,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Segunda_Chamada.jpg"
     },
     {
         "id": 78,
@@ -777,7 +777,7 @@
         "genero": "drama histórico",
         "autor": "Alessandro Marson e Angela Chaves",
         "ano": 2017,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Logotipo_de_Os_Dias_Eram_Assim.png"
     },
     {
         "id": 79,
@@ -787,7 +787,7 @@
         "genero": "drama",
         "autor": "Lucas Paraizo",
         "ano": 2017,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Sob_Pressão_(Globo).png"
     },
     {
         "id": 80,
@@ -797,7 +797,7 @@
         "genero": "infantil",
         "autor": "Flávio de Souza",
         "ano": 1994,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Castelo_Rá-Tim-Bum_logo.png"
     },
     {
         "id": 81,
@@ -807,7 +807,7 @@
         "genero": "drama",
         "autor": "Cao Hamburger",
         "ano": 2006,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/filhos-do-carnaval.jpeg"
     },
     {
         "id": 82,
@@ -817,7 +817,7 @@
         "genero": "comédia",
         "autor": "Cláudio Paiva",
         "ano": 2011,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/tapasandkiss.jpeg"
     },
     {
         "id": 83,
@@ -827,7 +827,7 @@
         "genero": "telenovela",
         "autor": "Benedito Ruy Barbosa",
         "ano": 1990,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Novela_Pantanal_(1990).jpg"
     },
     {
         "id": 84,
@@ -837,7 +837,7 @@
         "genero": "telenovela",
         "autor": "Gilberto Braga",
         "ano": 1988,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Logotipo_de_Vale_Tudo.png"
     },
     {
         "id": 85,
@@ -847,7 +847,7 @@
         "genero": "telenovela",
         "autor": "João Emanuel Carneiro",
         "ano": 2012,
-        "img-url": ""
+        "img-url": "../IMG/obras/series/Avenida-brasil-logo-300x225.jpg"
     },
     {
         "id": 86,
@@ -857,7 +857,7 @@
         "genero": "documentário",
         "autor": "Jorge Furtado",
         "ano": 1989,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/ilhadasflores.jpeg"
     },
     {
         "id": 87,
@@ -867,7 +867,7 @@
         "genero": "ficção científica",
         "autor": "Kleber Mendonça Filho",
         "ano": 2009,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/recifefrio.jpeg"
     },
     {
         "id": 88,
@@ -877,7 +877,7 @@
         "genero": "drama",
         "autor": "Kleber Mendonça Filho",
         "ano": 2005,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/Eletrodoméstica.png"
     },
     {
         "id": 89,
@@ -887,7 +887,7 @@
         "genero": "fantasia",
         "autor": "Kleber Mendonça Filho",
         "ano": 2004,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/vinilverde.jpeg"
     },
     {
         "id": 90,
@@ -897,7 +897,7 @@
         "genero": "drama",
         "autor": "Jorge Furtado e Ana Luiza Azevedo",
         "ano": 1988,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/barbosa.jpeg"
     },
     {
         "id": 91,
@@ -907,7 +907,7 @@
         "genero": "comédia",
         "autor": "Jorge Furtado e José Pedro Goulart",
         "ano": 1986,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/ODiaemqueDorivalEncarouaGuarda.jpeg"
     },
     {
         "id": 92,
@@ -917,7 +917,7 @@
         "genero": "drama",
         "autor": "Paulo Machline",
         "ano": 1998,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/umahistoriadefutebol.jpeg"
     },
     {
         "id": 93,
@@ -927,7 +927,7 @@
         "genero": "drama",
         "autor": "Ana Luiza Azevedo",
         "ano": 2002,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/donacristinaperdeuamemoria.jpeg"
     },
     {
         "id": 94,
@@ -937,7 +937,7 @@
         "genero": "animação",
         "autor": "Márcio Ramos",
         "ano": 2006,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/vidamaria.jpeg"
     },
     {
         "id": 95,
@@ -947,7 +947,7 @@
         "genero": "comédia",
         "autor": "Susana Garcia",
         "ano": 2016,
-        "img-url": ""
+        "img-url": "../IMG/obras/filmes/Minha_Mãe_é_uma_Peça_2.jpg"
     },
     {
         "id": 96,
@@ -957,7 +957,7 @@
         "genero": "documentário",
         "autor": "Leon Hirszman",
         "ano": 1964,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/maioriaabsoluta.jpeg"
     },
     {
         "id": 97,
@@ -967,7 +967,7 @@
         "genero": "experimental",
         "autor": "Glauber Rocha",
         "ano": 1959,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/opatio.jpeg"
     },
     {
         "id": 98,
@@ -977,7 +977,7 @@
         "genero": "animação",
         "autor": "Rosana Urbes",
         "ano": 2014,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/guida.jpeg"
     },
     {
         "id": 99,
@@ -987,7 +987,7 @@
         "genero": "experimental",
         "autor": "Zózimo Bulbul",
         "ano": 1973,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/almanoolho.jpeg"
     },
     {
         "id": 100,
@@ -997,6 +997,6 @@
         "genero": "drama",
         "autor": "Esmir Filho",
         "ano": 2006,
-        "img-url": ""
+        "img-url": "../IMG/obras/curtas/tapanapantera.jpeg"
     }
 ]

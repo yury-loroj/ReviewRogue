@@ -1,2 +1,6 @@
 yuji se edita a senha que se vai usar no zapperson
 estilize e deixe bonito essa coisa feia feita html puro xd
+
+
+yuji esse commit agora vai ser apenas mudando o index e do obra, faça o css disso 
+enquanto vou ver se vale a pena fazer esse bagulho de tipos  

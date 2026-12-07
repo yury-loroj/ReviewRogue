@@ -1,5 +1,5 @@
 
- // Este código só vai agir DEPOIS que o outro JS terminar o fetch
+ // Este código só vai agir depois que o outro JS terminar o fetch
   const urlParams = new URLSearchParams(window.location.search);
   const idObra = urlParams.get('id');
 
@@ -13,6 +13,8 @@ async function modifica() {
     document.getElementById("genero").textContent = "Gênero: " + dadoachado.genero;
     document.getElementById("autor").textContent = "Autor: " + dadoachado.autor;
     document.getElementById("img-obra").src = dadoachado["img-url"];
+
+    
 }
 
 document.addEventListener('dadosCarregados', () => {
