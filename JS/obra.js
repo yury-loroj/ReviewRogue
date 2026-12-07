@@ -14,7 +14,12 @@ async function modifica() {
     document.getElementById("autor").textContent = "Autor: " + dadoachado.autor;
     document.getElementById("img-obra").src = dadoachado["img-url"];
 
-    
+  
+}
+async function portextos(parte) {
+    const textopego = await fetch(`../database/textos do site/textobra/${parte}/${idObra}_${parte}.txt`);
+    const emtxt =  await textopego.text();
+    document.getElementById(parte).innerHTML = emtxt;
 }
 
 document.addEventListener('dadosCarregados', () => {
@@ -22,4 +27,8 @@ document.addEventListener('dadosCarregados', () => {
 
   // Agora window.dadospegos já existe e está preenchido!
   modifica();
+
+  portextos("enredo");
+  portextos("curiosidade")
+  portextos("importancia")
 });
