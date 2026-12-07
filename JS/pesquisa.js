@@ -1,7 +1,7 @@
 // variaveis
 const search = document.getElementById("pesquisar")
 const buttonclick = document.getElementById("buttonpesquisar")
-const database_obras = "../database/obras.json"; 
+const database_obras = "./database/obras.json"; 
 window.obras = null;
 
 // funcao async para pegar dados
@@ -22,7 +22,7 @@ function procuranome(){
 
     const pesquisa = window.obras.filter(item => item.nome.toLowerCase().includes(search.value.toLowerCase()))
     console.log(pesquisa)
-    window.location.href = `../HTML/obra.html?id=${pesquisa[0].id}`;
+    window.location.href = `./obra.html?id=${pesquisa[0].id}`;
     
 }
 
