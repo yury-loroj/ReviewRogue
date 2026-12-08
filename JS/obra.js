@@ -1,12 +1,12 @@
 
  // Este código só vai agir depois que o outro JS terminar o fetch
   const url = new URLSearchParams(window.location.search);
-  const idobra = urlParams.get('id');
+  const idurl = url.get('id');
 
 
 async function modifica() {
 
-    const dadoachado = await window.obras.find(obras => obras.id == idobra);
+    const dadoachado = await window.obras.find(obras => obras.id == idurl);
     await console.log(dadoachado)
     document.getElementById("nome-obra").textContent = dadoachado.nome;
     document.getElementById("data").textContent = "Ano: " + dadoachado.ano;
@@ -18,7 +18,7 @@ async function modifica() {
 }
 async function portextos(parte) {
   
-  const textopego = await fetch(`./database/textos do site/textobra/${parte}/${idobra}_${parte}.txt`)
+  const textopego = await fetch(`./database/textos do site/textobra/${parte}/${idurl}_${parte}.txt`)
   const emtxt =  await textopego.text()
   document.getElementById(parte).innerHTML = emtxt
   
