@@ -14,30 +14,26 @@
 
 </head>
 <body>
-   <nav>
-
-        <div class="navtitulo">
-
-          <!--bye bye marina logo  <img src="./IMG/homepage/marisa-twerk.gif"> -->
-            <a href="./index.html"><img src="./IMG/lg.png" id="logo"></a>
-            
-        </div>
-
-        <div class="navpesquisa">
+   <nav class="navbar">
+    <div class="logo">
+    <img src="./IMG/homepage/lg.png" id="logo">
+    </div>
+    <div class="navpesquisa">
             <input type="search" name="barra-de-pesquisa" id="pesquisar" placeholder="Pesquise sua obra">
             <button type="button" id="buttonpesquisar">enviar</button>
         </div>
-        <div class="navlinks">
-            <a href="tipos.html">Tipos</a>
-            <a href="">Futuramente</a>
-        </div>
-        <div class="navlogo">
-            <img src="imagem do perfil" alt="">
-        </div>
+        <ul>
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="">Categorias</a></li>
+            <li><a href="">Obras</a></li>
+            <li><a href="">Sobre</a></li>
+        </ul>
     </nav>
 
-    <main id="obra"> <div class="card">
-        <img src="" id="img-obra">
+    <main id="obra"> 
+        <div class="card">
+        <img src="" id="img-obra" alt="" role="button" tabindex="0"
+             aria-label="Mostrar informações da obra" aria-controls="info" aria-expanded="false">
         <div id="imgtext">
             <h1 id="nome-obra"></h1>
             </div>
@@ -47,50 +43,37 @@
             <p id="tipo">tipo: </p>
             <p id="genero">Gênero: </p>
             <p id="autor">autor: </p>
-            </div>
-       <!-- <div>
-            <img id="img-obra" src="" alt="">
-                
-        </div> 
-        
-        <div>
-            <h1 id="nome-obra">Nome da obra</h1>
-            <p id="data">Ano: </p>
-            <p id="tipo">tipo: </p>
-            <p id="genero">Gênero: </p>
-            <p id="autor">autor: </p>
-
+            <button id="vermais"></button>
         </div>
 
-        <div>v
+      
+
+        </div>
+          <div>
             <h2>história</h2>
-            <p id = "historia">texto da obra</p>
+            <p id = "enredo">texto da obra</p>
         </div>
 
-         <div>
+        <div>
             <h2>importancia</h2>
             <p id = "importancia">texto da obra</p>
         </div>
 
-         <div>
+        <div>
             <h2>curiosidades</h2>
-            <p id = "curiosidades">texto da obra</p>
+            <p id = "curiosidade">texto da obra</p>
         </div>
 
-        <div>
-            <h2>elenco</h2>
-            <p id = "elenco">texto da obra</p>
-        </div>
--->
+
     </main>
     <footer>
-        <p> fim da pagina obg por vê-la</p>
+        <a href="./index.html"><img src="./IMG/homepage/lg.png" id="logo"></a>
+        <a href="./obra.html"><p>Obras</p></a>
         <br>
-        <p>Integrantes: yuji e yury</p>
+        <p>Integrantes:<br>Arthur Yuji<br>Yury Vicente</p>
         <br>
-        <p>nosso Github ==></p>
-        <a href="https://github.com/yury-loroj/ReviewRogue"><img src="..IMG/homepage/marisa-twerk.gif" alt="marisa twerkando"></a>
-    </footer>
+        <a href="https://github.com/yury-loroj/ReviewRogue"><img src="./IMG/homepage/github_logo_icon_229278.webp"></a>
+</footer>
 </body>
 </html> 
 <!--Vai criar um site sobre para obra pesquisada entao nao faça uma de cada e sim transforme em dinamico

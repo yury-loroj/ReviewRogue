@@ -1,1 +1,0 @@
-todasdiv = document.querySelectorAll()

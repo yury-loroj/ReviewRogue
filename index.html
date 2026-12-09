@@ -8,34 +8,29 @@
 
     <script src="./JS/colocartextos.js" defer></script>
     <script src="./JS/pesquisa.js" defer></script>
-    
 
     <link rel="stylesheet" href="./CSS/nf.css">
+    <link rel="stylesheet" href="./CSS/cont.css">
+    <script src=".JS/carr.js" defer></script>
     
 </head>
 
 <!--yuji sua parte de estilizar com css está encarregado em suas mões-->
 <body>
-    <nav>
-
-        <div class="navtitulo">
-
-          <!--bye bye marina logo  <img src="./IMG/homepage/marisa-twerk.gif"> -->
-            <a href="index.html"><img src="./IMG/lg.png" id="logo"></a>
-            
-        </div>
-
-        <div class="navpesquisa">
+        <nav class="navbar">
+    <div class="logo">
+    <img src="./IMG/homepage/lg.png" id="logo">
+    </div>
+    <div class="navpesquisa">
             <input type="search" name="barra-de-pesquisa" id="pesquisar" placeholder="Pesquise sua obra">
             <button type="button" id="buttonpesquisar">enviar</button>
         </div>
-        <div class="navlinks">
-            <a href="./HTML/tipos.html">tipos</a>
-            <a href="">Futuramente</a>
-        </div>
-        <div class="navlogo">
-            <img src="imagem do perfil" alt="">
-        </div>
+        <ul>
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="">Categorias</a></li>
+            <li><a href="">Obras</a></li>
+            <li><a href="">Sobre</a></li>
+        </ul>
     </nav>
     <!--vai ter uma div mas agora é só texto -->
 
@@ -43,19 +38,13 @@
         <div>
         <h1>O que é o Review Rogue?</h1>
         <p id="p1"></p>
-        
-        </div>
-        <div>
         <h1>Por que da iniciativa?</h1>
-            <img id="dir" src="./IMG/marisa.jfif">
         <p id="p2"></p>
-        </div>
-        <div>
         <h1>História da 7ª Arte no Brasil</h1>
-        <img id="esq" src="./IMG/niteroi-incredible-view.jpg">
+            <img id="esq" src="./IMG/homepage/niteroi-incredible-view.jpg">
         <p id="p3"></p>
         <p id="p4"></p>
-        <img id="dir" src="./IMG/nordeste-930x620.webp">
+            <img id="dir" src="./IMG/homepage/nordeste-930x620.webp">
         <p id="p5"></p>
         <p id="p6"></p>
         <p id="p7"></p>
@@ -63,15 +52,14 @@
 
     </main>
 
-    <footer>
-        <p> fim da pagina obg por vê-la</p>
+     <footer>
+        <a href="./index.html"><img src="./IMG/homepage/lg.png" id="logo"></a>
+        <a href="./obra.html"><p>Obras</p></a>
         <br>
-        <p>Integrantes: yuji e yury</p>
+        <p>Integrantes:<br>Arthur Yuji<br>Yury Vicente</p>
         <br>
-        <p>nosso Github ==></p>
-        <a href="https://github.com/yury-loroj/ReviewRogue"><img src="./IMG/homepage/marisa-twerk.gif" alt="marisa twerkando"></a>
-    </footer>
-
+        <a href="https://github.com/yury-loroj/ReviewRogue"><img src="./IMG/homepage/github_logo_icon_229278.webp"></a>
+</footer>
 </body>
 
 </html>
